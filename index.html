@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Diya Fashion</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#ffe4e6,#f5d0fe);
+    color:#333;
+}
+
+/* Main Card */
+.card{
+    max-width:900px;
+    margin:25px auto;
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,0.1);
+    animation:fadeIn 1s ease;
+}
+
+/* Header */
+.header{
+    text-align:center;
+    padding:30px 15px;
+    background:linear-gradient(90deg,#ec4899,#a855f7);
+    color:white;
+}
+
+.logo{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid white;
+    margin-bottom:10px;
+    animation:float 3s infinite ease-in-out;
+}
+
+.header h1{
+    font-size:24px;
+}
+
+/* Sections */
+.section{
+    padding:25px 20px;
+    animation:slideUp 1s ease;
+}
+
+.section h2{
+    color:#db2777;
+    margin-bottom:12px;
+}
+
+.section p{
+    line-height:1.6;
+}
+
+/* Services Grid */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+}
+
+.service-box{
+    background:#fdf2f8;
+    padding:18px;
+    border-radius:12px;
+    text-align:center;
+    transition:.3s;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.service-box:hover{
+    transform:translateY(-6px) scale(1.03);
+    background:#fce7f3;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 18px;
+    background:#db2777;
+    color:white;
+    text-decoration:none;
+    border-radius:25px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#be185d;
+}
+
+/* Footer */
+.footer{
+    background:#18181b;
+    color:#e5e7eb;
+    text-align:center;
+    padding:18px;
+    font-size:14px;
+}
+
+/* Animations */
+@keyframes fadeIn{
+    from{opacity:0}
+    to{opacity:1}
+}
+
+@keyframes slideUp{
+    from{transform:translateY(30px);opacity:0}
+    to{transform:translateY(0);opacity:1}
+}
+
+@keyframes float{
+    0%{transform:translateY(0)}
+    50%{transform:translateY(-7px)}
+    100%{transform:translateY(0)}
+}
+
+/* Mobile spacing */
+@media(max-width:480px){
+    .header h1{font-size:20px;}
+    .logo{width:100px;height:100px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<!-- Header -->
+<div class="header">
+    <img src="diya.jpg" class="logo" alt="diya">
+         
+    <h1>Diya Fashion</h1>
+    <p>Trendy • Traditional • Stylish</p>
+</div>
+
+<!-- About -->
+<div class="section">
+    <h2>About Us</h2>
+    <p>
+        Diya Fashion provides stylish and quality fashion collections
+        for women and girls. We focus on modern trends, traditional wear,
+        and customer-friendly service with easy booking support.
+    </p>
+
+    <a href="#" class="btn">Shop Now</a>
+</div>
+
+<!-- Services -->
+<div class="section">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="service-box">👗 Women Fashion Wear</div>
+        <div class="service-box">🧵 Saree Collections</div>
+        <div class="service-box">✨ Designer Dress</div>
+        <div class="service-box">🛍 Boutique Orders</div>
+        <div class="service-box">📦 Custom Packing</div>
+        <div class="service-box">🚚 Home Delivery</div>
+    </div>
+</div>
+
+<!-- Contact -->
+<div class="section">
+    <h2>Contact</h2>
+    <p><b>Brand:</b> Diya Fashion</p>
+    <p><b>Instagram:</b> @diyafashion</p>
+    <p><b>Phone:</b> +91 9629361627</p>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    © 2026 Diya Fashion • Digital Card Website
+</div>
+
+</div>
+
+<script>
+// small click effect
+document.querySelectorAll('.service-box').forEach(box=>{
+    box.onclick=()=>{
+        box.style.background="#fbcfe8";
+        setTimeout(()=>box.style.background="#fdf2f8",300);
+    }
+});
+</script>
+
+</body>
+</html>
